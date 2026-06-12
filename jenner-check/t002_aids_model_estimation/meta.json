@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_aids_model_estimation",
+  "source_file": "projet.sas",
+  "source_blob_sha": "b2f79bebf735c39df98d1b099e9d211d97b4481a",
+  "source_commit": "66b1309a3765c71ff0f418015b1f219ead8727ae",
+  "tier": "real_data",
+  "notes": "AIDS demand system PROC MODEL estimation: inline DATALINES for 6 FRED series (34 years 1986-2019); RESTRICT statement enforces adding-up condition (a_alco+a_tobac+a_recrea=1) as in projet.sas; simplified linear translog price index for OLS convergence within anonymous-tier timeout; full quadratic translog + SUR system in the original requires longer runtime."
+}

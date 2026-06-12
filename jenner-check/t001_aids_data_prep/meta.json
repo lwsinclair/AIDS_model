@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_aids_data_prep",
+  "source_file": "projet.sas",
+  "source_blob_sha": "b2f79bebf735c39df98d1b099e9d211d97b4481a",
+  "source_commit": "66b1309a3765c71ff0f418015b1f219ead8727ae",
+  "tier": "real_data",
+  "notes": "AIDS demand system data preparation: 6 FRED time series (tobacco/alcohol/recreational quantity+price indices 1986-2019) substituted with inline DATALINES matching exact column shapes; hardcoded Windows paths removed; data cleaning, merging, budget share calculation, and log transformation steps from projet.sas preserved exactly."
+}
